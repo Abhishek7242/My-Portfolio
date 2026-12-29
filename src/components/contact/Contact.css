@@ -1,0 +1,233 @@
+.contact {
+  padding-top: clamp(1.5rem, 3vw, 2.5rem);
+  padding-bottom: var(--section-padding);
+  background: var(--bg-secondary);
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  justify-items: center;
+}
+
+.contact__desc,
+.contact__card-text {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0 0 2rem;
+}
+
+.contact__details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact__detail {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-lg);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition:
+    transform var(--transition),
+    border-color var(--transition),
+    background var(--transition);
+  min-width: 0;
+  flex-wrap: nowrap;
+}
+
+.contact__detail:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: rgba(0, 212, 170, 0.08);
+}
+
+.contact__detail-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 212, 170, 0.12);
+  border-radius: 50%;
+  font-size: 1.2rem;
+}
+
+.contact__detail > div {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.contact__detail strong,
+.contact__detail p,
+.contact__card-item a {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.contact__detail strong {
+  display: inline-block;
+  color: var(--text-primary);
+  margin-bottom: 0;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.contact__detail p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.contact__detail > div {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+.contact__card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.07),
+    rgba(255, 255, 255, 0.02)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.contact__card-label {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.75rem;
+}
+
+.contact__card-title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  margin: 0 0 1rem;
+}
+
+.contact__card-text {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin: 0 0 2rem;
+}
+
+.contact__card-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact__card-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-lg);
+  min-width: 0;
+}
+
+.contact__card-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(0, 212, 170, 0.14);
+  font-size: 1.2rem;
+}
+
+.contact__card-item-label {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.contact__card-item a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.contact__card-item a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .contact {
+    padding-block: clamp(1.5rem, 10vw, 2.5rem);
+  }
+
+  .contact__card {
+    padding: 1.4rem;
+  }
+
+  .contact__card-title {
+    font-size: 1.3rem;
+  }
+
+  .contact__card-text {
+    font-size: 0.9rem;
+  }
+
+  .contact__card-item {
+    gap: 0.6rem;
+    padding: 0.8rem 0.95rem;
+  }
+
+  .contact__card-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 0.95rem;
+  }
+
+  .contact__card-item-label {
+    font-size: 0.78rem;
+  }
+
+  .contact__detail {
+    gap: 0.6rem;
+    padding: 0.85rem 0.85rem;
+  }
+
+  .contact__detail-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+
+  .contact__detail strong {
+    font-size: 0.8rem;
+  }
+
+  .contact__detail p {
+    font-size: 0.82rem;
+  }
+}

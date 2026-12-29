@@ -1,0 +1,14 @@
+.app-content {
+  transition: opacity 0.8s ease;
+}
+
+.app-content--hidden {
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+}
+
+.app-content--visible {
+  opacity: 1;
+}
